@@ -1,0 +1,23 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environment
+venv/
+.venv/
+env/
+
+# IDE settings
+.idea/
+.vscode/
+
+# Model files (optional - you might want to commit your trained model)
+# *.pkl
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
